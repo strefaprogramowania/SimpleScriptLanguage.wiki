@@ -1,3 +1,4 @@
+# DLACZEGO TAKI PROJEKT?
 
 ![ogr](https://github.com/strefaprogramowania/SimpleScriptLanguage/assets/144836071/3d343061-64d3-48c1-a73f-cceeb1371535)
 
