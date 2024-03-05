@@ -14,5 +14,10 @@ Założeniem projektu jest stworzenie języka programowania ogólnego przeznacze
 * cyberbezpieczeństwo 
 * tworzenie frameworków
 ## PLAN ROZWOJU
+### FAZA I
+* tworzenie słów kluczowych
+* tworzenie gramatki semantyki i logiki
+* tworzenie leksera i parsera
+
 `
 
